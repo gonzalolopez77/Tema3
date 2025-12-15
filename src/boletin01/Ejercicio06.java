@@ -22,7 +22,7 @@ public class Ejercicio06 {
 
 		for(int i = 0; i<tabla.length; i++) {
 			
-			if(tabla[i] / 2 == 0) {
+			if(tabla[i] % 2 == 0) {
 			System.out.println("Indice " + i + ": " + tabla[i] + " par");
 			
 			}else {
